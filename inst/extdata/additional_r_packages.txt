@@ -3,4 +3,4 @@ png
 tiff
 biomaRt
 RTriangle
-FactoMiner
+FactoMineR
