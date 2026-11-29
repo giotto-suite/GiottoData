@@ -1,9 +1,6 @@
 scran
-MAST
 png
 tiff
 biomaRt
-trendsceek
-multinet
 RTriangle
 FactoMiner
