@@ -1,5 +1,8 @@
 # GiottoData 0.3.9 (in development)
 
+## New
+- `xenium_mini_breast_ffpe` ([`xenium_mini_breast_ffpe-v1`](https://github.com/drieslab/spatial-datasets/releases/tag/xenium_mini_breast_ffpe-v1)): a 1,000 um crop of 10x's Xenium FFPE Human Breast Biomarkers run (section S1_Bot, 280-gene panel), with 5,176 cells, 2,303,400 transcripts, cell and nucleus boundaries and the cropped DAPI image, in Xenium's legacy parquet and MEX layout
+
 ## Changes
 - `getSODBDataset()` converts the downloaded `.h5ad` with `GiottoConnect::anndataToGiotto()`; Giotto no longer provides `anndataToGiotto()`. GiottoConnect is in Suggests.
 
