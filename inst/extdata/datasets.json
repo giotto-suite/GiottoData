@@ -150,5 +150,14 @@
             "visiumhd_mini_crc.zip": "sha256:cfb6118a3e0d72efb6f7469aebd786314103dfabc85dfeac930d833475aa2179"
         },
         "extract": true
+    },
+    "cosmx_mini_breast_multiomic": {
+        "files": {
+            "bundle": ["https://github.com/drieslab/spatial-datasets/releases/download/cosmx_mini_breast_multiomic-v1/cosmx_mini_breast_multiomic.zip"]
+        },
+        "checksums": {
+            "cosmx_mini_breast_multiomic.zip": "sha256:bd1333fb5bbc8762d563741e8f199650c4fea53fe93ba9be65246e8b9e9a81b5"
+        },
+        "extract": true
     }
 }
