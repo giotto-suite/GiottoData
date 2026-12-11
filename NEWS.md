@@ -1,5 +1,8 @@
 # GiottoData 0.3.9 (in development)
 
+## New
+- `cosmx_mini_breast_multiomic` ([`cosmx_mini_breast_multiomic-v1`](https://github.com/drieslab/spatial-datasets/releases/tag/cosmx_mini_breast_multiomic-v1)): FOVs 137 and 138 of Bruker's CosMx Breast Cancer Multiomics run (Whole Transcriptome RNA and 64-plex Immuno-Oncology protein panels in the same cells), with 1,990 cells, 20,385 RNA features, 3,261,916 transcripts, 62 protein targets, 2 isotype controls and the two FOVs' CellComposite images, in the vendor flat-file layout (`rna/`, `protein/`)
+
 ## Changes
 - `getSODBDataset()` converts the downloaded `.h5ad` with `GiottoConnect::anndataToGiotto()`; Giotto no longer provides `anndataToGiotto()`. GiottoConnect is in Suggests.
 
