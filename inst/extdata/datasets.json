@@ -150,5 +150,14 @@
             "visiumhd_mini_crc.zip": "sha256:cfb6118a3e0d72efb6f7469aebd786314103dfabc85dfeac930d833475aa2179"
         },
         "extract": true
+    },
+    "xenium_mini_breast_ffpe": {
+        "files": {
+            "bundle": ["https://github.com/drieslab/spatial-datasets/releases/download/xenium_mini_breast_ffpe-v1/xenium_mini_breast_ffpe.zip"]
+        },
+        "checksums": {
+            "xenium_mini_breast_ffpe.zip": "sha256:dc0d47b19c28918113d170e94553546fac807b2d8598612a2f58e539c7b54598"
+        },
+        "extract": true
     }
 }
