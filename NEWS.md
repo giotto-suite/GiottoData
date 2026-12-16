@@ -3,6 +3,9 @@
 ## Changes
 - `getSODBDataset()` converts the downloaded `.h5ad` with `GiottoConnect::anndataToGiotto()`; Giotto no longer provides `anndataToGiotto()`. GiottoConnect is in Suggests.
 
+## Bug fixes
+- `cosmx_mini_colon_wtx` downloads v2 ([`cosmx_mini_colon_wtx-v2`](https://github.com/drieslab/spatial-datasets/releases/tag/cosmx_mini_colon_wtx-v2)): the same field of view (71), cut with the polygon file Bruker reissued on 2026-11-17. v1's polygons came from the file Bruker withdrew and sat away from their cells: 52.9% of the transcripts the vendor assigned to a cell fell inside its polygon, now 99.4%. The other four files hold the same rows, and the archive now carries `crop_manifest.json`
+
 # GiottoData 0.3.8
 
 ## New
