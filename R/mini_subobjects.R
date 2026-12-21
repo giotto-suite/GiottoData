@@ -36,8 +36,9 @@ loadSubObjectMini <- function(x, idx = 1L) {
     }
 
     # these minis were written before the 0.6.0 igraph migration, so they
-    # still carry @networkDT/@networkDT_before_filter and @igraph
-    if (x %in% c("spatialNetworkObj", "nnNetObj")) {
+    # still carry @networkDT/@networkDT_before_filter and @igraph; the
+    # spatLocsObj predates GiottoClass 0.9.1's x_index / y_index columns
+    if (x %in% c("spatialNetworkObj", "nnNetObj", "spatLocsObj")) {
         load_data <- methods::initialize(load_data)
     }
 
