@@ -1,6 +1,7 @@
 # GiottoData 0.3.9 (in development)
 
 ## Changes
+- `loadSubObjectMini("spatLocsObj")` returns the spatial locations with GiottoClass 0.9.1's `x_index` / `y_index` columns.
 - `getSODBDataset()` converts the downloaded `.h5ad` with `GiottoConnect::anndataToGiotto()`; Giotto no longer provides `anndataToGiotto()`. GiottoConnect is in Suggests.
 
 # GiottoData 0.3.8
